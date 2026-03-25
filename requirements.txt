@@ -1,0 +1,6 @@
+pytest==9.0.2
+allure-pytest==2.15.3
+selenium==4.29
+webdriver-manager==4.0.2
+python-dotenv==1.2.2
+requests==2.32.5
